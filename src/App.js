@@ -17,6 +17,8 @@ import Day10 from "./days/Day-10/Day10";
 import Day11 from "./days/Day-11/Day11";
 import Day12 from "./days/Day-12/Day12";
 import Day13 from "./days/Day-13/Day13";
+import Day14 from "./days/Day-14/Day14";
+import Project from "./days/Final_Sample_Project/project";
 function App() {
   return (
     <HashRouter>
@@ -37,6 +39,8 @@ function App() {
         <Route path="/day11" element={<Day11 />} />
         <Route path="/day12" element={<Day12 />} />
         <Route path="/day13" element={<Day13 />} />
+        <Route path="/day14" element={<Day14 />} />
+        <Route path="/project" element={<Project />} />
       </Routes>
 
       <Footer />
