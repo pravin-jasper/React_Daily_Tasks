@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
 
 export default function ProfileCard() {
   const [following, setFollowing] = useState(false);
@@ -29,7 +29,7 @@ export default function ProfileCard() {
         <div style={styles.imageWrapper}>
           <div style={styles.imageRing}>
             <img
-              src={`${process.env.PUBLIC_URL}/img/jaz.jpeg`}
+              src="/img/jaz.jpeg"
               alt="Pravin Jasper"
               style={styles.image}
             />
@@ -63,6 +63,7 @@ export default function ProfileCard() {
         {/* Bio */}
         <div style={styles.bioSection}>
           <h2 style={styles.sectionTitle}>
+            {/* eslint-disable-next-line react/jsx-no-comment-textnodes */}
             <span style={styles.blueText}>//</span> ABOUT ME
           </h2>
 
