@@ -1,5 +1,5 @@
 
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -19,9 +19,10 @@ import Day12 from "./days/Day-12/Day12";
 import Day13 from "./days/Day-13/Day13";
 import Day14 from "./days/Day-14/Day14";
 import Project from "./days/Final_Sample_Project/project";
+
 function App() {
   return (
-    <HashRouter>
+    <Router>
       <Navbar />
 
       <Routes>
@@ -44,7 +45,7 @@ function App() {
       </Routes>
 
       <Footer />
-    </HashRouter>
+    </Router>
   );
 }
 
